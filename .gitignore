@@ -1,0 +1,7 @@
+# Tomcat logs 
+/logs/ 
+/temp/ 
+/work/ 
+*.class 
+*.log 
+/WEB-INF/lib/ 
